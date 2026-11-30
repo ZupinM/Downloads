@@ -10,7 +10,7 @@ Latest builds of the Helios service software and firmware for SAT CONTROL positi
 | Helios Mobile | [HeliosMobile.apk](https://github.com/ZupinM/Downloads/raw/main/HeliosMobile/HeliosMobile.apk) | 1.1 | 2026-11-12 | cf7180f |
 | SigmaG | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/SigmaG/mware.bin) | 1400 | 2026-11-30 | c33a12b |
 | Sigma (LoRa) | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/Sigma/LoRa/mware.bin) | 1400 | 2026-11-30 | dd8696b |
-| Sigma (RS485) | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/Sigma/RS485/mware.bin) | 1400 | 2026-11-19 | e1368ed |
+| Sigma (RS485) | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/Sigma/RS485/mware.bin) | 1400 | 2026-11-30 | dd8696b |
 | PicoG | [picog_fw.bin](https://github.com/ZupinM/Downloads/raw/main/PicoG/picog_fw.bin) | 2029 | 2026-11-12 | 8abaa6c |
 | Micro-F | [micro_fw.bin](https://github.com/ZupinM/Downloads/raw/main/Micro/micro_fw.bin) | 8060 | 2026-11-19 | 6d73c38 |
 | Converter | [zb2rs_fw.bin](https://github.com/ZupinM/Downloads/raw/main/Converter/zb2rs_fw.bin) | 7038 | 2026-11-12 | 4e3e70d |
