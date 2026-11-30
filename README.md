@@ -21,7 +21,7 @@ Latest builds of the Helios service software and firmware for SAT CONTROL positi
 
 | Project | Download | Version | Built | Source |
 |---|---|---|---|---|
-| SigmaG | [sigma_bw.bin](https://github.com/ZupinM/Downloads/raw/main/SigmaG/sigma_bw.bin) | 1015 | 2026-11-30 | 886f754 |
+| SigmaG | [sigma_bw.bin](https://github.com/ZupinM/Downloads/raw/main/SigmaG/sigma_bw.bin) | 1015 | 2026-11-30 | c33a12b |
 | Sigma | [sigma_bw.bin](https://github.com/ZupinM/Downloads/raw/main/Sigma/sigma_bw.bin) | 1015 | 2026-11-19 | e1368ed |
 | PicoG | [picog_bw.bin](https://github.com/ZupinM/Downloads/raw/main/PicoG/picog_bw.bin) | 2004 | 2026-07-13 | - |
 | Micro-F | [micro_bw.bin](https://github.com/ZupinM/Downloads/raw/main/Micro/micro_bw.bin) | 8008 | 2026-10-14 | fd77018 |
