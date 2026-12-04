@@ -11,7 +11,7 @@ Latest builds of the Helios service software and firmware for SAT CONTROL positi
 | SigmaG | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/SigmaG/mware.bin) | 1400 | 2026-12-04 | 10cd1c5 |
 | Sigma (LoRa) | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/Sigma/LoRa/mware.bin) | 1400 | 2026-12-04 | 794b47d |
 | Sigma (RS485) | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/Sigma/RS485/mware.bin) | 1400 | 2026-12-04 | 794b47d |
-| PicoG | [picog_fw.bin](https://github.com/ZupinM/Downloads/raw/main/PicoG/picog_fw.bin) | 2029 | 2026-11-12 | 8abaa6c |
+| PicoG | [picog_fw.bin](https://github.com/ZupinM/Downloads/raw/main/PicoG/picog_fw.bin) | 2030 | 2026-12-04 | e852508 |
 | Micro-F | [micro_fw.bin](https://github.com/ZupinM/Downloads/raw/main/Micro/micro_fw.bin) | 8060 | 2026-12-04 | 59f1101 |
 | Converter | [zb2rs_fw.bin](https://github.com/ZupinM/Downloads/raw/main/Converter/zb2rs_fw.bin) | 7038 | 2026-11-12 | 4e3e70d |
 | NanoD | [nanod_fw.bin](https://github.com/ZupinM/Downloads/raw/main/NanoD/nanod_fw.bin) | 6046 | 2026-10-14 | dfcab31 |
