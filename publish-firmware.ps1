@@ -37,6 +37,23 @@ if ($Version) {
     }
 }
 
+# One version number = one binary: devices and Helios only load a higher version, so a changed build under a
+# published number would reach nobody. Checked against the St1 share and the copy in this repo.
+& "$downloads\push-binary.ps1" sync
+$new = (Get-FileHash "$BuildDir\$Name.bin").Hash
+$todo = 0
+foreach ($dir in @($ShareFolders | ForEach-Object { "$share\$_" }) + (Join-Path $downloads $Folder)) {
+    $old = if (Test-Path "$dir\$Name.ini") { [regex]::Match((Get-Content "$dir\$Name.ini" -Raw), 'version=(\d+)').Groups[1].Value }
+    if ($old -and (Test-Path "$dir\$Name.bin")) {
+        if ([int]$old -ge [int]$version -and (Get-FileHash "$dir\$Name.bin").Hash -ne $new) {
+            throw "$Name ${version}: $dir already holds version $old with a different binary. NOT published - raise the version first."
+        }
+        if ([int]$old -eq [int]$version) { continue }   # this build is there already
+    }
+    $todo++
+}
+if (-not $todo) { Write-Host "publish-firmware: $Name $version is already published, nothing to do"; return }
+
 # St1 share: live copy in the folder, archived copy in backup\v<version>
 foreach ($f in $ShareFolders) {
     foreach ($dest in "$share\$f", "$share\$f\backup\$BackupPrefix$version") {
@@ -46,7 +63,6 @@ foreach ($f in $ShareFolders) {
     Write-Host "publish-firmware: copied $Name to $share\$f and backup\$BackupPrefix$version"
 }
 
-& "$downloads\push-binary.ps1" sync
 New-Item -ItemType Directory -Force (Join-Path $downloads $Folder) | Out-Null
 Copy-Item "$BuildDir\$Name.bin", "$BuildDir\$Name.ini" (Join-Path $downloads $Folder) -Force
 & "$downloads\push-binary.ps1" publish -Project $Project -File "$Folder/$Name.bin" -Version $version -SourceRepo $SourceRepo
