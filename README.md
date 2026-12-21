@@ -13,7 +13,7 @@ Latest builds of the Helios service software and firmware for SAT CONTROL positi
 | Sigma (RS485) | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/Sigma/RS485/mware.bin) | 1401 | 2026-12-21 | 91a42ca |
 | PicoG | [picog_fw.bin](https://github.com/ZupinM/Downloads/raw/main/PicoG/picog_fw.bin) | 2032 | 2026-12-21 | b634187 |
 | Micro-F | [micro_fw.bin](https://github.com/ZupinM/Downloads/raw/main/Micro/micro_fw.bin) | 8061 | 2026-12-14 | 2b32052 |
-| Converter | [zb2rs_fw.bin](https://github.com/ZupinM/Downloads/raw/main/Converter/zb2rs_fw.bin) | 7038 | 2026-11-12 | 4e3e70d |
+| Converter | [zb2rs_fw.bin](https://github.com/ZupinM/Downloads/raw/main/Converter/zb2rs_fw.bin) | 7039 | 2026-12-21 | efae0c1 |
 | NanoD | [nanod_fw.bin](https://github.com/ZupinM/Downloads/raw/main/NanoD/nanod_fw.bin) | 6046 | 2026-10-14 | dfcab31 |
 | Nano | [nano_fw.bin](https://github.com/ZupinM/Downloads/raw/main/Nano/nano_fw.bin) | 3053 | 2026-10-14 | 389d125 |
 
