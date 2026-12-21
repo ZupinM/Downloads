@@ -6,7 +6,7 @@ Latest builds of the Helios service software and firmware for SAT CONTROL positi
 
 | Project | Download | Version | Built | Source |
 |---|---|---|---|---|
-| Helios Analytics | [HeliosAnalytics2.zip](https://github.com/ZupinM/Downloads/raw/main/Helios/HeliosAnalytics2.zip) | 2.0.33 | 2026-11-12 | dec9484 |
+| Helios Analytics | [HeliosAnalytics2.zip](https://github.com/ZupinM/Downloads/raw/main/Helios/HeliosAnalytics2.zip) | 2.0.34 | 2026-12-21 | 1df8bdb |
 | Helios Mobile | [HeliosMobile.apk](https://github.com/ZupinM/Downloads/raw/main/HeliosMobile/HeliosMobile.apk) | 1.2 | 2026-12-03 | 40bcff1 |
 | SigmaG | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/SigmaG/mware.bin) | 1401 | 2026-12-21 | 7af77af |
 | Sigma (LoRa) | [mware.bin](https://github.com/ZupinM/Downloads/raw/main/Sigma/LoRa/mware.bin) | 1401 | 2026-12-21 | 91a42ca |
